@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Galaga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud" aria-label="Game status">
+      <div>
+        <span class="hud-label">SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+      <div>
+        <span class="hud-label">LEVEL</span>
+        <strong id="level">1</strong>
+      </div>
+      <div>
+        <span class="hud-label">LIVES</span>
+        <strong id="lives">3</strong>
+      </div>
+      <div>
+        <span class="hud-label">POWER</span>
+        <strong id="power">Normal</strong>
+      </div>
+      <button id="startButton" type="button">Start</button>
+    </header>
+
+    <section class="stage" aria-label="Mini Galaga game">
+      <canvas id="gameCanvas" width="480" height="640"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>MINI GALAGA</h1>
+        <p>Arrow keys move, Space fires</p>
+        <button id="overlayButton" type="button">Start Mission</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game-state.js"></script>
+  <script src="game-audio.js"></script>
+  <script src="game-render.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
